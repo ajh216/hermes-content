@@ -7,9 +7,8 @@ I haven't extensively tested it in stand-alone, no context invocation. I find th
 ```
 
 ### Sources:
-This skill and its companion helper script are specifically designed to work with America's Test Kitchen (I am a paying subscriber, my intent is not to defraud them). The approach should be adaptable to any recipe site you might like - it's the script that does the difficult work of deterministically extracting the ingredients. A little time with developer options in your browser and it should be easy enough to replicate for other sites. 
+This skill and its companion helper script are specifically designed to work **exclusively with America's Test Kitchen** (I am a paying subscriber, my intent is not to defraud them). The approach should be adaptable to any recipe site you might like - it's the script that does the difficult work of deterministically extracting the ingredients. A little time with developer options in your browser and it should be easy enough to replicate for other sites. 
 
 #### Caveats:
-I haven't been able to perfect it to spit out every ingredient with perfection - **it does occasionally miss or skip things.**
 
-Be sure to use the URLs provided in its output and verify that it got everything; otherwise you might be making a second trip.
+*none for now*
